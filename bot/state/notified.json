@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-11-27",
+  "day": "2026-11-28",
   "n": 3
  },
- "digest_last": "2026-11-27",
+ "digest_last": "2026-11-28",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -74,7 +74,7 @@
    "min": 701
   },
   "d_CGK@MXP": {
-   "min": 873
+   "min": 767
   },
   "d_CMB@FCO-CIA": {
    "min": 821
@@ -209,7 +209,7 @@
    "min": 588
   },
   "d_TER@MXP": {
-   "min": 525
+   "min": 450
   },
   "d_TOS@FCO-CIA": {
    "min": 348
@@ -242,7 +242,7 @@
    "min": 455
   },
   "t_azzorre-isole@LIN": {
-   "min": 536
+   "min": 461
   },
   "t_azzorre-isole@MXP": {
    "min": 463
@@ -269,7 +269,7 @@
    "min": 929
   },
   "t_borneo-tanjung-puting-giava@MXP": {
-   "min": 943
+   "min": 868
   },
   "t_canada-great-bear@FCO-CIA": {
    "min": 930
@@ -296,7 +296,7 @@
    "min": 870
   },
   "t_capo-verde-isole@FCO-CIA": {
-   "min": 761
+   "min": 688
   },
   "t_capo-verde-isole@MXP": {
    "min": 579
