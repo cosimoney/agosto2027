@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-11-28",
-  "n": 3
+  "day": "2026-11-29",
+  "n": 2
  },
- "digest_last": "2026-11-28",
+ "digest_last": "2026-11-29",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -116,7 +116,7 @@
    "min": 390
   },
   "d_EVN@PSA": {
-   "min": 465
+   "min": 411
   },
   "d_EZE@MXP": {
    "min": 851
@@ -162,6 +162,9 @@
   },
   "d_KEF@PSA": {
    "min": 564
+  },
+  "d_KGL@MXP": {
+   "min": 963
   },
   "d_KUL@FCO-CIA": {
    "min": 792
@@ -349,6 +352,9 @@
   "t_islanda-ring-road@MXP": {
    "min": 325
   },
+  "t_kenya-zanzibar@FCO-CIA": {
+   "min": 950
+  },
   "t_kirghizistan-almaty@FCO-CIA": {
    "min": 603
   },
@@ -425,7 +431,7 @@
    "min": 840
   },
   "t_usa-grand-circle@PSA": {
-   "min": 968
+   "min": 874
   },
   "t_usa-pacific-northwest@FCO-CIA": {
    "min": 940
@@ -446,7 +452,7 @@
    "min": 878
   },
   "t_usa-sierra-nevada@FCO-CIA": {
-   "min": 767
+   "min": 542
   },
   "t_usa-sierra-nevada@LIN": {
    "min": 684
