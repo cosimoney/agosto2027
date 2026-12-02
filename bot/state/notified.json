@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-11-30",
-  "n": 1
+  "day": "2026-12-02",
+  "n": 3
  },
- "digest_last": "2026-11-29",
+ "digest_last": "2026-12-02",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -101,7 +101,7 @@
    "min": 411
   },
   "d_EVE@LIN": {
-   "min": 676
+   "min": 528
   },
   "d_EVE@MXP": {
    "min": 274
@@ -191,7 +191,7 @@
    "min": 754
   },
   "d_SID@FCO-CIA": {
-   "min": 869
+   "min": 771
   },
   "d_SID@MXP": {
    "min": 399
@@ -227,7 +227,7 @@
    "min": 567
   },
   "d_VXE@FCO-CIA": {
-   "min": 881
+   "min": 808
   },
   "d_VXE@MXP": {
    "min": 806
@@ -275,7 +275,7 @@
    "min": 868
   },
   "t_canada-great-bear@FCO-CIA": {
-   "min": 930
+   "min": 830
   },
   "t_canada-great-bear@LIN": {
    "min": 891
@@ -402,6 +402,9 @@
   },
   "t_sri-lanka@MXP": {
    "min": 749
+  },
+  "t_sudafrica-kruger-garden@FCO-CIA": {
+   "min": 980
   },
   "t_sudafrica-kruger-garden@MXP": {
    "min": 945
