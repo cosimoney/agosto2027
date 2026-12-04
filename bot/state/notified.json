@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-02",
+  "day": "2026-12-04",
   "n": 3
  },
- "digest_last": "2026-12-02",
+ "digest_last": "2026-12-04",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -327,6 +327,9 @@
   },
   "t_georgia-svaneti@MXP": {
    "min": 190
+  },
+  "t_georgia-svaneti@PSA": {
+   "min": 540
   },
   "t_glacier-waterton@FCO-CIA": {
    "min": 880
