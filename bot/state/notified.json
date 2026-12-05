@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "n": 3
  },
- "digest_last": "2026-12-04",
+ "digest_last": "2026-12-05",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -28,7 +28,7 @@
   "d_YUL": {
    "last": 685,
    "thr": 1000,
-   "under": true
+   "under": false
   },
   "t_argentina-nord": {
    "last": 851,
@@ -146,7 +146,7 @@
    "min": 420
   },
   "d_GYD@PSA": {
-   "min": 731
+   "min": 574
   },
   "d_ISB@FCO-CIA": {
    "min": 817
