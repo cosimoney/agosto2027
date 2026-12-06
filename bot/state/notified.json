@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "n": 3
  },
- "digest_last": "2026-12-05",
+ "digest_last": "2026-12-06",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -28,7 +28,7 @@
   "d_YUL": {
    "last": 685,
    "thr": 1000,
-   "under": false
+   "under": true
   },
   "t_argentina-nord": {
    "last": 851,
@@ -62,10 +62,13 @@
    "min": 432
   },
   "d_BOO@LIN": {
-   "min": 605
+   "min": 500
   },
   "d_BOO@MXP": {
    "min": 381
+  },
+  "d_BOO@PSA": {
+   "min": 524
   },
   "d_BVC@FCO-CIA": {
    "min": 639
