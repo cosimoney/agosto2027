@@ -3,7 +3,7 @@
   "day": "2026-12-06",
   "n": 3
  },
- "digest_last": "2026-12-08",
+ "digest_last": "2026-12-10",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -87,6 +87,9 @@
   },
   "d_DPS@MXP": {
    "min": 929
+  },
+  "d_EBB@FCO-CIA": {
+   "min": 876
   },
   "d_EDI@FCO-CIA": {
    "min": 230
@@ -414,6 +417,9 @@
   },
   "t_sudafrica-kruger-garden@MXP": {
    "min": 945
+  },
+  "t_uganda-rwanda@FCO-CIA": {
+   "min": 876
   },
   "t_uganda-rwanda@MXP": {
    "min": 938
