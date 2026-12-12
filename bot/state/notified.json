@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-11",
-  "n": 2
+  "day": "2026-12-12",
+  "n": 1
  },
- "digest_last": "2026-12-10",
+ "digest_last": "2026-12-12",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -380,7 +380,7 @@
    "min": 367
   },
   "t_lofoten-tromso@LIN": {
-   "min": 396
+   "min": 341
   },
   "t_lofoten-tromso@MXP": {
    "min": 274
