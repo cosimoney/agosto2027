@@ -1,0 +1,214 @@
+{"k":"IO|EZE|CJC|2027-08-15","st":"empty","fl":[],"age":0}
+{"k":"IO|RAI|SFL|2027-08-16","st":"empty","fl":[],"age":1}
+{"k":"IR|SID|VXE|2027-08-15|2027-08-24","st":"empty","fl":[],"age":1}
+{"k":"IO|PDL|PIX|2027-08-14","st":"empty","fl":[],"age":15}
+{"k":"IO|HOR|TER|2027-08-18","st":"empty","fl":[],"age":15}
+{"k":"IO|IGR|SLA|2027-08-19","st":"empty","fl":[],"age":0}
+{"k":"IO|MQP|PLZ|2027-08-14","st":"empty","fl":[],"age":1}
+{"k":"IO|WGP|DPS|2027-08-15","st":"empty","fl":[],"age":0}
+{"k":"IO|UTN|CPT|2027-08-18","st":"empty","fl":[],"age":9}
+{"k":"IR|LIM|JAE|2027-08-18|2027-08-22","st":"empty","fl":[],"age":5}
+{"k":"IO|RUN|MRU|2027-08-16","st":"empty","fl":[],"age":3}
+{"k":"IR|LPB|UYU|2027-08-20|2027-08-22","st":"empty","fl":[],"age":5}
+{"k":"IO|LPB|LIM|2027-08-22","st":"empty","fl":[],"age":5}
+{"k":"IO|UYU|LPB|2027-08-19","st":"empty","fl":[],"age":0}
+{"k":"IO|LPB|SCL|2027-08-21","st":"empty","fl":[],"age":0}
+{"k":"IR|YVR|YXY|2027-08-10|2027-08-19","st":"empty","fl":[],"age":2}
+{"k":"IO|WDH|VFA|2027-08-22","st":"empty","fl":[],"age":1}
+{"k":"IO|VFA|WDH|2027-08-24","st":"empty","fl":[],"age":1}
+{"k":"IR|KEF|KUS|2027-08-13|2027-08-17","st":"empty","fl":[],"age":15}
+{"k":"IO|JNB|MUB|2027-08-11","st":"empty","fl":[],"age":1}
+{"k":"IO|CGB|CGR|2027-08-18","st":"empty","fl":[],"age":6}
+{"k":"IO|MQP|VNX|2027-08-14","st":"empty","fl":[],"age":1}
+{"k":"IO|VNX|JNB|2027-08-20","st":"empty","fl":[],"age":1}
+{"k":"IO|PDL|PIX|2027-08-18","st":"empty","fl":[],"age":14}
+{"k":"IO|HOR|TER|2027-08-22","st":"empty","fl":[],"age":14}
+{"k":"IO|MQP|PLZ|2027-08-16","st":"empty","fl":[],"age":8}
+{"k":"IO|WDH|VFA|2027-08-19","st":"empty","fl":[],"age":0}
+{"k":"IO|VFA|WDH|2027-08-21","st":"empty","fl":[],"age":0}
+{"k":"IO|UIO|GPS|2027-08-15","st":"empty","fl":[],"age":2}
+{"k":"IO|GPS|GYE|2027-08-20","st":"empty","fl":[],"age":2}
+{"k":"IO|JNB|MUB|2027-08-13","st":"empty","fl":[],"age":8}
+{"k":"IO|VNX|JNB|2027-08-22","st":"empty","fl":[],"age":8}
+{"k":"IO|MQP|VNX|2027-08-16","st":"empty","fl":[],"age":8}
+{"k":"IO|TLE|TNR|2027-08-19","st":"empty","fl":[],"age":1}
+{"k":"IO|UPG|MDC|2027-08-16","st":"empty","fl":[],"age":0}
+{"k":"IO|LUN|MFU|2027-08-11","st":"empty","fl":[],"age":1}
+{"k":"IR|TMS|PCP|2027-08-16|2027-08-20","st":"empty","fl":[],"age":1}
+{"k":"IO|LAD|SDD|2027-08-13","st":"empty","fl":[],"age":1}
+{"k":"IO|MSZ|LAD|2027-08-19","st":"empty","fl":[],"age":1}
+{"k":"IO|KCH|MZV|2027-08-16","st":"empty","fl":[],"age":1}
+{"k":"IO|SLA|SCL|2027-08-25","st":"empty","fl":[],"age":0}
+{"k":"IO|TER|PDL|2027-08-24","st":"empty","fl":[],"age":14}
+{"k":"IO|GYE|UIO|2027-08-21","st":"empty","fl":[],"age":2}
+{"k":"IO|ZNZ|JRO|2027-08-21","st":"empty","fl":[],"age":2}
+{"k":"IO|PEK|URC|2027-08-11","st":"empty","fl":[],"age":0}
+{"k":"IO|LHW|PEK|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IR|PEK|XNN|2027-08-11|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|MDC|UPG|2027-08-21","st":"ok","fl":[{"price":100,"al":["Lion"],"dur":105,"segs":[{"f":"MDC","t":"UPG","dd":"2027-08-21","dt":"11:40","ad":"2027-08-21","at":"13:25","m":105,"c":"JT","n":"743","a":"Lion"}],"best":true},{"price":100,"al":["Lion"],"dur":105,"segs":[{"f":"MDC","t":"UPG","dd":"2027-08-21","dt":"11:40","ad":"2027-08-21","at":"13:25","m":105,"c":"JT","n":"1743","a":"Lion"}],"best":true},{"price":100,"al":["Lion"],"dur":105,"segs":[{"f":"MDC","t":"UPG","dd":"2027-08-21","dt":"11:40","ad":"2027-08-21","at":"13:25","m":105,"c":"JT","n":"1643","a":"Lion"}],"best":true}],"age":5}
+{"k":"IO|LLW|LUN|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|MYY|KCH|2027-08-21","st":"ok","fl":[{"price":28,"al":["AirAsia"],"dur":55,"segs":[{"f":"MYY","t":"KCH","dd":"2027-08-21","dt":"19:40","ad":"2027-08-21","at":"20:35","m":55,"c":"AK","n":"6185","a":"AirAsia"}],"best":false},{"price":28,"al":["AirAsia"],"dur":60,"segs":[{"f":"MYY","t":"KCH","dd":"2027-08-21","dt":"10:20","ad":"2027-08-21","at":"11:20","m":60,"c":"AK","n":"6191","a":"AirAsia"}],"best":true},{"price":28,"al":["AirAsia"],"dur":60,"segs":[{"f":"MYY","t":"KCH","dd":"2027-08-21","dt":"13:00","ad":"2027-08-21","at":"14:00","m":60,"c":"AK","n":"6193","a":"AirAsia"}],"best":true}],"age":4}
+{"k":"IO|EZE|CJC|2027-08-12","st":"empty","fl":[],"age":4}
+{"k":"IO|PDL|PIX|2027-08-17","st":"empty","fl":[],"age":2}
+{"k":"IO|HOR|TER|2027-08-21","st":"empty","fl":[],"age":2}
+{"k":"IO|IGR|SLA|2027-08-16","st":"empty","fl":[],"age":4}
+{"k":"IO|MQP|PLZ|2027-08-12","st":"empty","fl":[],"age":13}
+{"k":"IO|UTN|CPT|2027-08-19","st":"empty","fl":[],"age":13}
+{"k":"IO|WGP|DPS|2027-08-20","st":"empty","fl":[],"age":2}
+{"k":"IR|LIM|JAE|2027-08-17|2027-08-21","st":"empty","fl":[],"age":8}
+{"k":"IO|LPB|LIM|2027-08-21","st":"empty","fl":[],"age":8}
+{"k":"IR|LPB|UYU|2027-08-19|2027-08-21","st":"empty","fl":[],"age":8}
+{"k":"IO|UYU|LPB|2027-08-14","st":"empty","fl":[],"age":4}
+{"k":"IO|LPB|SCL|2027-08-16","st":"empty","fl":[],"age":4}
+{"k":"IR|YVR|YXY|2027-08-13|2027-08-22","st":"empty","fl":[],"age":0}
+{"k":"IO|UIO|GPS|2027-08-17","st":"empty","fl":[],"age":13}
+{"k":"IO|GPS|GYE|2027-08-22","st":"empty","fl":[],"age":13}
+{"k":"IO|CGB|CGR|2027-08-19","st":"empty","fl":[],"age":3}
+{"k":"IO|JNB|MUB|2027-08-09","st":"empty","fl":[],"age":13}
+{"k":"IO|MQP|VNX|2027-08-12","st":"empty","fl":[],"age":13}
+{"k":"IO|SLA|SCL|2027-08-22","st":"empty","fl":[],"age":4}
+{"k":"IO|VNX|JNB|2027-08-18","st":"empty","fl":[],"age":13}
+{"k":"IO|TER|PDL|2027-08-23","st":"empty","fl":[],"age":2}
+{"k":"IO|GYE|UIO|2027-08-23","st":"empty","fl":[],"age":13}
+{"k":"IO|ZNZ|JRO|2027-08-23","st":"empty","fl":[],"age":0}
+{"k":"IO|PDL|PIX|2027-08-16","st":"empty","fl":[],"age":9}
+{"k":"IO|HOR|TER|2027-08-20","st":"empty","fl":[],"age":9}
+{"k":"IO|UYU|LPB|2027-08-16","st":"empty","fl":[],"age":2}
+{"k":"IO|LPB|SCL|2027-08-18","st":"empty","fl":[],"age":2}
+{"k":"IR|YVR|YXY|2027-08-15|2027-08-24","st":"empty","fl":[],"age":9}
+{"k":"IR|KEF|KUS|2027-08-18|2027-08-22","st":"empty","fl":[],"age":5}
+{"k":"IO|UIO|GPS|2027-08-14","st":"empty","fl":[],"age":4}
+{"k":"IO|GPS|GYE|2027-08-19","st":"empty","fl":[],"age":4}
+{"k":"IO|CGB|CGR|2027-08-12","st":"empty","fl":[],"age":12}
+{"k":"IO|TER|PDL|2027-08-22","st":"empty","fl":[],"age":9}
+{"k":"IO|GYE|UIO|2027-08-20","st":"empty","fl":[],"age":4}
+{"k":"IO|ZNZ|JRO|2027-08-16","st":"empty","fl":[],"age":12}
+{"k":"IR|YVR|YXY|2027-08-14|2027-08-23","st":"empty","fl":[],"age":5}
+{"k":"IO|UIO|GPS|2027-08-10","st":"empty","fl":[],"age":1}
+{"k":"IO|GPS|GYE|2027-08-15","st":"empty","fl":[],"age":1}
+{"k":"IO|GYE|UIO|2027-08-16","st":"empty","fl":[],"age":1}
+{"k":"IO|ZNZ|JRO|2027-08-19","st":"empty","fl":[],"age":4}
+{"k":"IR|LPB|UYU|2027-08-22|2027-08-24","st":"empty","fl":[],"age":2}
+{"k":"IR|LIM|JAE|2027-08-20|2027-08-24","st":"empty","fl":[],"age":2}
+{"k":"IO|RUN|MRU|2027-08-19","st":"empty","fl":[],"age":6}
+{"k":"IO|UYU|LPB|2027-08-17","st":"empty","fl":[],"age":6}
+{"k":"IR|KEF|KUS|2027-08-19|2027-08-23","st":"empty","fl":[],"age":10}
+{"k":"IO|TER|PDL|2027-08-20","st":"empty","fl":[],"age":10}
+{"k":"IR|LPB|UYU|2027-08-21|2027-08-23","st":"empty","fl":[],"age":9}
+{"k":"IR|LIM|JAE|2027-08-19|2027-08-23","st":"empty","fl":[],"age":9}
+{"k":"IO|LPB|LIM|2027-08-23","st":"empty","fl":[],"age":9}
+{"k":"IO|WDH|VFA|2027-08-18","st":"empty","fl":[],"age":7}
+{"k":"IO|CGB|CGR|2027-08-20","st":"empty","fl":[],"age":1}
+{"k":"IO|VFA|WDH|2027-08-20","st":"empty","fl":[],"age":7}
+{"k":"IO|ZNZ|JRO|2027-08-18","st":"empty","fl":[],"age":5}
+{"k":"IO|PDL|PIX|2027-08-15","st":"empty","fl":[],"age":0}
+{"k":"IO|HOR|TER|2027-08-19","st":"empty","fl":[],"age":0}
+{"k":"IO|TER|PDL|2027-08-21","st":"empty","fl":[],"age":0}
+{"k":"IO|RAI|SFL|2027-08-12","st":"empty","fl":[],"age":8}
+{"k":"IR|SID|VXE|2027-08-11|2027-08-20","st":"empty","fl":[],"age":8}
+{"k":"IO|WGP|DPS|2027-08-21","st":"empty","fl":[],"age":8}
+{"k":"IR|KEF|KUS|2027-08-15|2027-08-19","st":"empty","fl":[],"age":8}
+{"k":"IO|CGB|CGR|2027-08-16","st":"empty","fl":[],"age":8}
+{"k":"IO|ZNZ|JRO|2027-08-20","st":"empty","fl":[],"age":8}
+{"k":"IR|YVR|YXY|2027-08-11|2027-08-20","st":"empty","fl":[],"age":8}
+{"k":"IO|UTN|CPT|2027-08-20","st":"empty","fl":[],"age":1}
+{"k":"IO|LPB|LIM|2027-08-24","st":"empty","fl":[],"age":2}
+{"k":"IO|UIO|GPS|2027-08-16","st":"empty","fl":[],"age":0}
+{"k":"IO|GPS|GYE|2027-08-21","st":"empty","fl":[],"age":0}
+{"k":"IO|GYE|UIO|2027-08-22","st":"empty","fl":[],"age":0}
+{"k":"IO|CGK|PKN|2027-08-09","st":"ok","fl":[{"price":95,"al":["Batik Air"],"dur":85,"segs":[{"f":"CGK","t":"PKN","dd":"2027-08-09","dt":"06:00","ad":"2027-08-09","at":"07:25","m":85,"c":"ID","n":"6202","a":"Batik Air"}],"best":false},{"price":95,"al":["Batik Air"],"dur":85,"segs":[{"f":"CGK","t":"PKN","dd":"2027-08-09","dt":"14:05","ad":"2027-08-09","at":"15:30","m":85,"c":"ID","n":"6204","a":"Batik Air"}],"best":false},{"price":179,"al":["Lion","Batik Air"],"dur":330,"segs":[{"f":"CGK","t":"SUB","dd":"2027-08-09","dt":"03:30","ad":"2027-08-09","at":"05:00","m":90,"c":"JT","n":"690","a":"Lion"},{"f":"SUB","t":"PKN","dd":"2027-08-09","dt":"07:50","ad":"2027-08-09","at":"09:00","m":70,"c":"ID","n":"6135","a":"Batik Air"}],"best":false,"ly":{"SUB":"Surabaya"}}],"age":5}
+{"k":"IO|PKN|SRG|2027-08-12","st":"ok","fl":[{"price":78,"al":["Batik Air"],"dur":65,"segs":[{"f":"PKN","t":"SRG","dd":"2027-08-12","dt":"10:25","ad":"2027-08-12","at":"11:30","m":65,"c":"ID","n":"6303","a":"Batik Air"}],"best":false},{"price":181,"al":["Batik Air","Wings Abadi Airlines"],"dur":180,"segs":[{"f":"PKN","t":"SUB","dd":"2027-08-12","dt":"09:45","ad":"2027-08-12","at":"10:55","m":70,"c":"ID","n":"6134","a":"Batik Air"},{"f":"SUB","t":"SRG","dd":"2027-08-12","dt":"11:50","ad":"2027-08-12","at":"12:45","m":55,"c":"IW","n":"1897","a":"Wings Abadi Airlines"}],"best":false,"ly":{"SUB":"Surabaya"}}],"age":5}
+{"k":"IO|YIA|DPS|2027-08-16","st":"ok","fl":[{"price":81,"al":["Lion"],"dur":85,"segs":[{"f":"YIA","t":"DPS","dd":"2027-08-16","dt":"11:20","ad":"2027-08-16","at":"13:45","m":85,"c":"JT","n":"123","a":"Lion"}],"best":true},{"price":81,"al":["Lion"],"dur":85,"segs":[{"f":"YIA","t":"DPS","dd":"2027-08-16","dt":"16:10","ad":"2027-08-16","at":"18:35","m":85,"c":"JT","n":"121","a":"Lion"}],"best":true},{"price":168,"al":["Batik Air","Lion"],"dur":275,"segs":[{"f":"YIA","t":"CGK","dd":"2027-08-16","dt":"15:00","ad":"2027-08-16","at":"16:10","m":70,"c":"ID","n":"6345","a":"Batik Air"},{"f":"CGK","t":"DPS","dd":"2027-08-16","dt":"17:40","ad":"2027-08-16","at":"20:35","m":115,"c":"JT","n":"12","a":"Lion"}],"best":false,"ly":{"CGK":"Giacarta"}}],"age":5}
+{"k":"IO|DPS|CGK|2027-08-18","st":"ok","fl":[{"price":102,"al":["Lion"],"dur":115,"segs":[{"f":"DPS","t":"CGK","dd":"2027-08-18","dt":"08:05","ad":"2027-08-18","at":"09:00","m":115,"c":"JT","n":"21","a":"Lion"}],"best":false},{"price":102,"al":["Lion"],"dur":115,"segs":[{"f":"DPS","t":"CGK","dd":"2027-08-18","dt":"12:10","ad":"2027-08-18","at":"13:05","m":115,"c":"JT","n":"31","a":"Lion"}],"best":false},{"price":102,"al":["Lion"],"dur":115,"segs":[{"f":"DPS","t":"CGK","dd":"2027-08-18","dt":"13:15","ad":"2027-08-18","at":"14:10","m":115,"c":"JT","n":"35","a":"Lion"}],"best":false}],"age":1}
+{"k":"IO|LIM|CUZ|2027-08-15","st":"ok","fl":[{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-15","dt":"09:55","ad":"2027-08-15","at":"11:20","m":85,"c":"JA","n":"7017","a":"JetSMART"}],"best":true},{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-15","dt":"05:00","ad":"2027-08-15","at":"06:25","m":85,"c":"JA","n":"7019","a":"JetSMART"}],"best":false},{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-15","dt":"05:30","ad":"2027-08-15","at":"06:55","m":85,"c":"JA","n":"7031","a":"JetSMART"}],"best":false}],"age":5}
+{"k":"IO|GOH|JAV|2027-08-15","st":"ok","fl":[{"price":425,"al":["Air Greenland"],"dur":90,"segs":[{"f":"GOH","t":"JAV","dd":"2027-08-15","dt":"09:00","ad":"2027-08-15","at":"10:30","m":90,"c":"GL","n":"1590","a":"Air Greenland"}],"best":false},{"price":425,"al":["Air Greenland"],"dur":90,"segs":[{"f":"GOH","t":"JAV","dd":"2027-08-15","dt":"14:00","ad":"2027-08-15","at":"15:30","m":90,"c":"GL","n":"1596","a":"Air Greenland"}],"best":false},{"price":659,"al":["Air Greenland"],"dur":90,"segs":[{"f":"GOH","t":"JAV","dd":"2027-08-15","dt":"08:30","ad":"2027-08-15","at":"10:00","m":90,"c":"GL","n":"592","a":"Air Greenland"}],"best":false}],"age":5}
+{"k":"IO|YVR|YYC|2027-08-11","st":"empty","fl":[],"age":0}
+{"k":"IO|RAI|SFL|2027-08-13","st":"empty","fl":[],"age":6}
+{"k":"IO|RAI|VXE|2027-08-15","st":"ok","fl":[{"price":90,"al":["Cabo Verde Airlines"],"dur":45,"segs":[{"f":"RAI","t":"VXE","dd":"2027-08-15","dt":"08:00","ad":"2027-08-15","at":"08:45","m":45,"c":"VR","n":"640","a":"Cabo Verde Airlines"}],"best":false}],"age":6}
+{"k":"IR|SID|VXE|2027-08-12|2027-08-21","st":"empty","fl":[],"age":6}
+{"k":"IO|LPB|SCL|2027-08-19","st":"empty","fl":[],"age":6}
+{"k":"IO|WDH|VFA|2027-08-16","st":"empty","fl":[],"age":6}
+{"k":"IO|VFA|WDH|2027-08-18","st":"empty","fl":[],"age":6}
+{"k":"IO|VFA|WDH|2027-08-19","st":"empty","fl":[],"age":5}
+{"k":"IO|WDH|VFA|2027-08-17","st":"empty","fl":[],"age":5}
+{"k":"IO|RAI|VXE|2027-08-18","st":"empty","fl":[],"age":1}
+{"k":"IR|LIM|ATA|2027-08-13|2027-08-17","st":"ok","fl":[{"price":120,"al":["LATAM"],"dur":60,"segs":[{"f":"LIM","t":"ATA","dd":"2027-08-13","dt":"07:10","ad":"2027-08-13","at":"08:10","m":60,"c":"LA","n":"2059","a":"LATAM"}],"best":false}],"age":5}
+{"k":"IO|NBO|ZNZ|2027-08-12","st":"ok","fl":[{"price":254,"al":["Flightlink Limited"],"dur":90,"segs":[{"f":"NBO","t":"ZNZ","dd":"2027-08-12","dt":"18:00","ad":"2027-08-12","at":"19:30","m":90,"c":"YS","n":"116","a":"Flightlink Limited"}],"best":false}],"age":5}
+{"k":"IO|HOR|TER|2027-08-17","st":"empty","fl":[],"age":4}
+{"k":"IO|PDL|PIX|2027-08-13","st":"empty","fl":[],"age":4}
+{"k":"IR|KEF|KUS|2027-08-11|2027-08-15","st":"empty","fl":[],"age":0}
+{"k":"IR|DEL|IXL|2027-08-10|2027-08-19","st":"ok","fl":[{"price":266,"al":["IndiGo"],"dur":90,"segs":[{"f":"DEL","t":"IXL","dd":"2027-08-10","dt":"11:30","ad":"2027-08-10","at":"13:00","m":90,"c":"6E","n":"6350","a":"IndiGo"}],"best":true},{"price":266,"al":["IndiGo"],"dur":95,"segs":[{"f":"DEL","t":"IXL","dd":"2027-08-10","dt":"10:45","ad":"2027-08-10","at":"12:20","m":95,"c":"6E","n":"6084","a":"IndiGo"}],"best":true},{"price":266,"al":["IndiGo"],"dur":95,"segs":[{"f":"DEL","t":"IXL","dd":"2027-08-10","dt":"11:45","ad":"2027-08-10","at":"13:20","m":95,"c":"6E","n":"6429","a":"IndiGo"}],"best":true}],"age":2}
+{"k":"IO|TER|PDL|2027-08-19","st":"empty","fl":[],"age":4}
+{"k":"IO|KBR|SDK|2027-08-12","st":"ok","fl":[{"price":151,"al":["AirAsia"],"dur":285,"segs":[{"f":"KBR","t":"KUL","dd":"2027-08-12","dt":"16:20","ad":"2027-08-12","at":"17:20","m":60,"c":"AK","n":"6437","a":"AirAsia"},{"f":"KUL","t":"SDK","dd":"2027-08-12","dt":"18:20","ad":"2027-08-12","at":"21:05","m":165,"c":"AK","n":"5196","a":"AirAsia"}],"best":false,"ly":{"KUL":"Territorio Federale di Kuala Lumpur"}},{"price":151,"al":["AirAsia"],"dur":350,"segs":[{"f":"KBR","t":"KUL","dd":"2027-08-12","dt":"12:30","ad":"2027-08-12","at":"13:35","m":65,"c":"AK","n":"6443","a":"AirAsia"},{"f":"KUL","t":"SDK","dd":"2027-08-12","dt":"15:25","ad":"2027-08-12","at":"18:20","m":175,"c":"AK","n":"5194","a":"AirAsia"}],"best":false,"ly":{"KUL":"Territorio Federale di Kuala Lumpur"}}],"age":4}
+{"k":"IO|SDK|BKI|2027-08-15","st":"ok","fl":[{"price":59,"al":["AirAsia"],"dur":45,"segs":[{"f":"SDK","t":"BKI","dd":"2027-08-15","dt":"13:35","ad":"2027-08-15","at":"14:20","m":45,"c":"AK","n":"6491","a":"AirAsia"}],"best":true},{"price":59,"al":["AirAsia"],"dur":45,"segs":[{"f":"SDK","t":"BKI","dd":"2027-08-15","dt":"15:15","ad":"2027-08-15","at":"16:00","m":45,"c":"AK","n":"6497","a":"AirAsia"}],"best":true},{"price":59,"al":["AirAsia"],"dur":45,"segs":[{"f":"SDK","t":"BKI","dd":"2027-08-15","dt":"07:55","ad":"2027-08-15","at":"08:40","m":45,"c":"AK","n":"6493","a":"AirAsia"}],"best":false}],"age":4}
+{"k":"IO|BKI|KUL|2027-08-17","st":"ok","fl":[{"price":67,"al":["Malaysia Airlines"],"dur":155,"segs":[{"f":"BKI","t":"KUL","dd":"2027-08-17","dt":"06:50","ad":"2027-08-17","at":"09:25","m":155,"c":"MH","n":"2603","a":"Malaysia Airlines"}],"best":false},{"price":67,"al":["Malaysia Airlines"],"dur":160,"segs":[{"f":"BKI","t":"KUL","dd":"2027-08-17","dt":"09:30","ad":"2027-08-17","at":"12:10","m":160,"c":"MH","n":"2613","a":"Malaysia Airlines"}],"best":true},{"price":67,"al":["Malaysia Airlines"],"dur":160,"segs":[{"f":"BKI","t":"KUL","dd":"2027-08-17","dt":"11:30","ad":"2027-08-17","at":"14:10","m":160,"c":"MH","n":"2621","a":"Malaysia Airlines"}],"best":true}],"age":4}
+{"k":"IR|GIG|IGU|2027-08-19|2027-08-21","st":"ok","fl":[{"price":171,"al":["Gol"],"dur":475,"segs":[{"f":"GIG","t":"CGH","dd":"2027-08-19","dt":"06:00","ad":"2027-08-19","at":"07:15","m":75,"c":"G3","n":"1549","a":"Gol"},{"f":"CGH","t":"IGU","dd":"2027-08-19","dt":"12:10","ad":"2027-08-19","at":"13:55","m":105,"c":"G3","n":"1274","a":"Gol"}],"best":false,"ly":{"CGH":"San Paolo"}},{"price":193,"al":["Gol"],"dur":135,"segs":[{"f":"GIG","t":"IGU","dd":"2027-08-19","dt":"07:15","ad":"2027-08-19","at":"09:30","m":135,"c":"G3","n":"1860","a":"Gol"}],"best":true},{"price":193,"al":["Gol"],"dur":135,"segs":[{"f":"GIG","t":"IGU","dd":"2027-08-19","dt":"21:35","ad":"2027-08-19","at":"23:50","m":135,"c":"G3","n":"1876","a":"Gol"}],"best":true}],"age":4}
+{"k":"IO|LIM|CUZ|2027-08-17","st":"ok","fl":[{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-17","dt":"08:55","ad":"2027-08-17","at":"10:20","m":85,"c":"JA","n":"7025","a":"JetSMART"}],"best":true},{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-17","dt":"09:20","ad":"2027-08-17","at":"10:45","m":85,"c":"JA","n":"7037","a":"JetSMART"}],"best":true},{"price":59,"al":["JetSMART"],"dur":85,"segs":[{"f":"LIM","t":"CUZ","dd":"2027-08-17","dt":"11:10","ad":"2027-08-17","at":"12:35","m":85,"c":"JA","n":"7039","a":"JetSMART"}],"best":true}],"age":4}
+{"k":"IO|CUZ|LIM|2027-08-24","st":"ok","fl":[{"price":53,"al":["JetSMART"],"dur":100,"segs":[{"f":"CUZ","t":"LIM","dd":"2027-08-24","dt":"10:55","ad":"2027-08-24","at":"12:35","m":100,"c":"JA","n":"7024","a":"JetSMART"}],"best":true},{"price":53,"al":["JetSMART"],"dur":100,"segs":[{"f":"CUZ","t":"LIM","dd":"2027-08-24","dt":"11:20","ad":"2027-08-24","at":"13:00","m":100,"c":"JA","n":"7036","a":"JetSMART"}],"best":true},{"price":53,"al":["JetSMART"],"dur":100,"segs":[{"f":"CUZ","t":"LIM","dd":"2027-08-24","dt":"13:10","ad":"2027-08-24","at":"14:50","m":100,"c":"JA","n":"7038","a":"JetSMART"}],"best":true}],"age":4}
+{"k":"IR|HND|CTS|2027-08-14|2027-08-23","st":"ok","fl":[{"price":161,"al":["Air Do"],"dur":90,"segs":[{"f":"HND","t":"CTS","dd":"2027-08-14","dt":"12:50","ad":"2027-08-14","at":"14:20","m":90,"c":"HD","n":"23","a":"Air Do"}],"best":true},{"price":161,"al":["ANA"],"dur":90,"segs":[{"f":"HND","t":"CTS","dd":"2027-08-14","dt":"15:00","ad":"2027-08-14","at":"16:30","m":90,"c":"NH","n":"69","a":"ANA"}],"best":true},{"price":161,"al":["ANA"],"dur":90,"segs":[{"f":"HND","t":"CTS","dd":"2027-08-14","dt":"07:00","ad":"2027-08-14","at":"08:30","m":90,"c":"NH","n":"51","a":"ANA"}],"best":false}],"age":4}
+{"k":"IR|LIM|ATA|2027-08-15|2027-08-19","st":"empty","fl":[],"age":2}
+{"k":"IO|NBO|ZNZ|2027-08-13","st":"empty","fl":[],"age":3}
+{"k":"IO|FOR|SLZ|2027-08-15","st":"ok","fl":[{"price":75,"al":["LATAM"],"dur":80,"segs":[{"f":"FOR","t":"SLZ","dd":"2027-08-15","dt":"00:40","ad":"2027-08-15","at":"02:00","m":80,"c":"LA","n":"3197","a":"LATAM"}],"best":true},{"price":75,"al":["LATAM"],"dur":80,"segs":[{"f":"FOR","t":"SLZ","dd":"2027-08-15","dt":"14:20","ad":"2027-08-15","at":"15:40","m":80,"c":"LA","n":"3510","a":"LATAM"}],"best":true},{"price":150,"al":["Gol"],"dur":285,"segs":[{"f":"FOR","t":"SSA","dd":"2027-08-15","dt":"11:50","ad":"2027-08-15","at":"13:40","m":110,"c":"G3","n":"1991","a":"Gol"},{"f":"SSA","t":"SLZ","dd":"2027-08-15","dt":"14:25","ad":"2027-08-15","at":"16:35","m":130,"c":"G3","n":"2136","a":"Gol"}],"best":true,"ly":{"SSA":"Salvador"}}],"age":3}
+{"k":"IO|HRE|VFA|2027-08-23","st":"ok","fl":[{"price":175,"al":["Fastjet"],"dur":70,"segs":[{"f":"HRE","t":"VFA","dd":"2027-08-23","dt":"08:50","ad":"2027-08-23","at":"10:00","m":70,"c":"FN","n":"8003","a":"Fastjet"}],"best":false},{"price":175,"al":["Fastjet"],"dur":70,"segs":[{"f":"HRE","t":"VFA","dd":"2027-08-23","dt":"09:40","ad":"2027-08-23","at":"10:50","m":70,"c":"FN","n":"8005","a":"Fastjet"}],"best":false}],"age":1}
+{"k":"IO|JNB|MUB|2027-08-07","st":"empty","fl":[],"age":2}
+{"k":"IO|MQP|PLZ|2027-08-15","st":"empty","fl":[],"age":2}
+{"k":"IO|MQP|VNX|2027-08-10","st":"empty","fl":[],"age":2}
+{"k":"IO|VNX|JNB|2027-08-16","st":"empty","fl":[],"age":2}
+{"k":"IO|LOP|DPS|2027-08-23","st":"ok","fl":[{"price":47,"al":["TransNusa"],"dur":40,"segs":[{"f":"LOP","t":"DPS","dd":"2027-08-23","dt":"11:30","ad":"2027-08-23","at":"12:10","m":40,"c":"8B","n":"5253","a":"TransNusa"}],"best":true},{"price":47,"al":["TransNusa"],"dur":40,"segs":[{"f":"LOP","t":"DPS","dd":"2027-08-23","dt":"13:50","ad":"2027-08-23","at":"14:30","m":40,"c":"8B","n":"5255","a":"TransNusa"}],"best":true},{"price":47,"al":["TransNusa"],"dur":40,"segs":[{"f":"LOP","t":"DPS","dd":"2027-08-23","dt":"17:05","ad":"2027-08-23","at":"17:45","m":40,"c":"8B","n":"5257","a":"TransNusa"}],"best":true}],"age":2}
+{"k":"IO|SLA|AEP|2027-08-25","st":"ok","fl":[{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-25","dt":"11:10","ad":"2027-08-25","at":"13:15","m":125,"c":"AR","n":"1495","a":"Aerolineas Argentinas"}],"best":true},{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-25","dt":"13:15","ad":"2027-08-25","at":"15:20","m":125,"c":"AR","n":"1497","a":"Aerolineas Argentinas"}],"best":true},{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-25","dt":"08:10","ad":"2027-08-25","at":"10:15","m":125,"c":"AR","n":"1489","a":"Aerolineas Argentinas"}],"best":false}],"age":2}
+{"k":"IO|AEP|IGR|2027-08-17","st":"ok","fl":[{"price":66,"al":["JetSMART"],"dur":113,"segs":[{"f":"AEP","t":"IGR","dd":"2027-08-17","dt":"18:35","ad":"2027-08-17","at":"20:28","m":113,"c":"JA","n":"3144","a":"JetSMART"}],"best":true},{"price":66,"al":["JetSMART"],"dur":113,"segs":[{"f":"AEP","t":"IGR","dd":"2027-08-17","dt":"06:10","ad":"2027-08-17","at":"08:03","m":113,"c":"JA","n":"3140","a":"JetSMART"}],"best":false},{"price":78,"al":["Aerolineas Argentinas"],"dur":115,"segs":[{"f":"AEP","t":"IGR","dd":"2027-08-17","dt":"11:15","ad":"2027-08-17","at":"13:10","m":115,"c":"AR","n":"1782","a":"Aerolineas Argentinas"}],"best":true}],"age":2}
+{"k":"IR|DPS|LBJ|2027-08-18|2027-08-21","st":"ok","fl":[{"price":144,"al":["Indonesia AirAsia"],"dur":70,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-18","dt":"14:20","ad":"2027-08-18","at":"15:30","m":70,"c":"QZ","n":"642","a":"Indonesia AirAsia"}],"best":true},{"price":144,"al":["Indonesia AirAsia"],"dur":70,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-18","dt":"07:05","ad":"2027-08-18","at":"08:15","m":70,"c":"QZ","n":"644","a":"Indonesia AirAsia"}],"best":false},{"price":144,"al":["Indonesia AirAsia"],"dur":75,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-18","dt":"11:25","ad":"2027-08-18","at":"12:40","m":75,"c":"QZ","n":"646","a":"Indonesia AirAsia"}],"best":true}],"age":2}
+{"k":"IO|SLA|AEP|2027-08-24","st":"ok","fl":[{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-24","dt":"11:10","ad":"2027-08-24","at":"13:15","m":125,"c":"AR","n":"1495","a":"Aerolineas Argentinas"}],"best":true},{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-24","dt":"08:10","ad":"2027-08-24","at":"10:15","m":125,"c":"AR","n":"1489","a":"Aerolineas Argentinas"}],"best":false},{"price":80,"al":["Aerolineas Argentinas"],"dur":125,"segs":[{"f":"SLA","t":"AEP","dd":"2027-08-24","dt":"17:55","ad":"2027-08-24","at":"20:00","m":125,"c":"AR","n":"1499","a":"Aerolineas Argentinas"}],"best":false}],"age":2}
+{"k":"IO|AEP|BRC|2027-08-18","st":"ok","fl":[{"price":64,"al":["JetSMART"],"dur":141,"segs":[{"f":"AEP","t":"BRC","dd":"2027-08-18","dt":"13:56","ad":"2027-08-18","at":"16:17","m":141,"c":"JA","n":"3043","a":"JetSMART"}],"best":true},{"price":66,"al":["JetSMART"],"dur":141,"segs":[{"f":"AEP","t":"BRC","dd":"2027-08-18","dt":"16:50","ad":"2027-08-18","at":"19:11","m":141,"c":"JA","n":"3047","a":"JetSMART"}],"best":true},{"price":66,"al":["JetSMART"],"dur":141,"segs":[{"f":"AEP","t":"BRC","dd":"2027-08-18","dt":"18:21","ad":"2027-08-18","at":"20:42","m":141,"c":"JA","n":"3049","a":"JetSMART"}],"best":false}],"age":2}
+{"k":"IO|BRC|AEP|2027-08-24","st":"ok","fl":[{"price":81,"al":["JetSMART"],"dur":128,"segs":[{"f":"BRC","t":"AEP","dd":"2027-08-24","dt":"09:36","ad":"2027-08-24","at":"11:44","m":128,"c":"JA","n":"3040","a":"JetSMART"}],"best":true},{"price":81,"al":["JetSMART"],"dur":128,"segs":[{"f":"BRC","t":"AEP","dd":"2027-08-24","dt":"14:16","ad":"2027-08-24","at":"16:24","m":128,"c":"JA","n":"3042","a":"JetSMART"}],"best":false},{"price":81,"al":["JetSMART"],"dur":128,"segs":[{"f":"BRC","t":"AEP","dd":"2027-08-24","dt":"15:56","ad":"2027-08-24","at":"18:04","m":128,"c":"JA","n":"3044","a":"JetSMART"}],"best":false}],"age":2}
+{"k":"IO|DPS|TMC|2027-08-15","st":"ok","fl":[{"price":70,"al":["Batik Air"],"dur":70,"segs":[{"f":"DPS","t":"TMC","dd":"2027-08-15","dt":"09:10","ad":"2027-08-15","at":"10:20","m":70,"c":"ID","n":"6324","a":"Batik Air"}],"best":false},{"price":143,"al":["Lion","Batik Air"],"dur":215,"segs":[{"f":"DPS","t":"SUB","dd":"2027-08-15","dt":"10:35","ad":"2027-08-15","at":"10:35","m":60,"c":"JT","n":"805","a":"Lion"},{"f":"SUB","t":"TMC","dd":"2027-08-15","dt":"11:50","ad":"2027-08-15","at":"14:10","m":80,"c":"ID","n":"6328","a":"Batik Air"}],"best":false,"ly":{"SUB":"Surabaya"}}],"age":2}
+{"k":"IR|DPS|LBJ|2027-08-20|2027-08-23","st":"empty","fl":[],"age":2}
+{"k":"IO|DPS|LBJ|2027-08-16","st":"ok","fl":[{"price":75,"al":["Indonesia AirAsia"],"dur":70,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-16","dt":"14:20","ad":"2027-08-16","at":"15:30","m":70,"c":"QZ","n":"642","a":"Indonesia AirAsia"}],"best":true},{"price":75,"al":["Indonesia AirAsia"],"dur":70,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-16","dt":"07:05","ad":"2027-08-16","at":"08:15","m":70,"c":"QZ","n":"644","a":"Indonesia AirAsia"}],"best":false},{"price":75,"al":["Indonesia AirAsia"],"dur":75,"segs":[{"f":"DPS","t":"LBJ","dd":"2027-08-16","dt":"11:25","ad":"2027-08-16","at":"12:40","m":75,"c":"QZ","n":"646","a":"Indonesia AirAsia"}],"best":true}],"age":2}
+{"k":"IO|ENE|DPS|2027-08-23","st":"ok","fl":[{"price":134,"al":["Wings Abadi Airlines","Batik Air"],"dur":150,"segs":[{"f":"ENE","t":"LBJ","dd":"2027-08-23","dt":"08:30","ad":"2027-08-23","at":"09:20","m":50,"c":"IW","n":"1831","a":"Wings Abadi Airlines"},{"f":"LBJ","t":"DPS","dd":"2027-08-23","dt":"09:50","ad":"2027-08-23","at":"11:00","m":70,"c":"ID","n":"6332","a":"Batik Air"}],"best":false,"ly":{"LBJ":"Labuan Bajo"}}],"age":2}
+{"k":"IO|SCL|CJC|2027-08-15","st":"ok","fl":[{"price":46,"al":["JetSMART"],"dur":130,"segs":[{"f":"SCL","t":"CJC","dd":"2027-08-15","dt":"09:20","ad":"2027-08-15","at":"11:30","m":130,"c":"JA","n":"40","a":"JetSMART"}],"best":true},{"price":46,"al":["JetSMART"],"dur":130,"segs":[{"f":"SCL","t":"CJC","dd":"2027-08-15","dt":"14:20","ad":"2027-08-15","at":"16:30","m":130,"c":"JA","n":"44","a":"JetSMART"}],"best":true},{"price":46,"al":["JetSMART"],"dur":130,"segs":[{"f":"SCL","t":"CJC","dd":"2027-08-15","dt":"19:15","ad":"2027-08-15","at":"21:25","m":130,"c":"JA","n":"48","a":"JetSMART"}],"best":false}],"age":2}
+{"k":"IO|RUN|MRU|2027-08-17","st":"empty","fl":[],"age":1}
+{"k":"IO|CGK|YIA|2027-08-14","st":"ok","fl":[{"price":51,"al":["TransNusa"],"dur":70,"segs":[{"f":"CGK","t":"YIA","dd":"2027-08-14","dt":"10:40","ad":"2027-08-14","at":"11:50","m":70,"c":"8B","n":"5530","a":"TransNusa"}],"best":true},{"price":57,"al":["Lion"],"dur":70,"segs":[{"f":"CGK","t":"YIA","dd":"2027-08-14","dt":"12:00","ad":"2027-08-14","at":"13:10","m":70,"c":"JT","n":"336","a":"Lion"}],"best":true},{"price":63,"al":["Lion"],"dur":70,"segs":[{"f":"CGK","t":"YIA","dd":"2027-08-14","dt":"08:30","ad":"2027-08-14","at":"09:40","m":70,"c":"JT","n":"312","a":"Lion"}],"best":false}],"age":1}
+{"k":"IO|DPS|YIA|2027-08-14","st":"ok","fl":[{"price":81,"al":["Lion"],"dur":90,"segs":[{"f":"DPS","t":"YIA","dd":"2027-08-14","dt":"10:10","ad":"2027-08-14","at":"10:40","m":90,"c":"JT","n":"122","a":"Lion"}],"best":true},{"price":81,"al":["Lion"],"dur":90,"segs":[{"f":"DPS","t":"YIA","dd":"2027-08-14","dt":"15:00","ad":"2027-08-14","at":"15:30","m":90,"c":"JT","n":"120","a":"Lion"}],"best":true},{"price":169,"al":["Lion","Batik Air"],"dur":335,"segs":[{"f":"DPS","t":"CGK","dd":"2027-08-14","dt":"14:45","ad":"2027-08-14","at":"15:40","m":115,"c":"JT","n":"33","a":"Lion"},{"f":"CGK","t":"YIA","dd":"2027-08-14","dt":"18:10","ad":"2027-08-14","at":"19:20","m":70,"c":"ID","n":"6374","a":"Batik Air"}],"best":false,"ly":{"CGK":"Giacarta"}}],"age":1}
+{"k":"IO|ZNZ|JRO|2027-08-22","st":"empty","fl":[],"age":1}
+{"k":"IO|OAX|MEX|2027-08-24","st":"ok","fl":[{"price":81,"al":["Aeromexico"],"dur":74,"segs":[{"f":"OAX","t":"MEX","dd":"2027-08-24","dt":"12:51","ad":"2027-08-24","at":"14:05","m":74,"c":"AM","n":"1051","a":"Aeromexico"}],"best":true},{"price":81,"al":["Aeromexico"],"dur":75,"segs":[{"f":"OAX","t":"MEX","dd":"2027-08-24","dt":"06:00","ad":"2027-08-24","at":"07:15","m":75,"c":"AM","n":"1045","a":"Aeromexico"}],"best":false},{"price":81,"al":["Aeromexico"],"dur":78,"segs":[{"f":"OAX","t":"MEX","dd":"2027-08-24","dt":"20:47","ad":"2027-08-24","at":"22:05","m":78,"c":"AM","n":"1057","a":"Aeromexico"}],"best":false}],"age":1}
+{"k":"IO|KUL|KBR|2027-08-09","st":"ok","fl":[{"price":28,"al":["AirAsia"],"dur":60,"segs":[{"f":"KUL","t":"KBR","dd":"2027-08-09","dt":"16:40","ad":"2027-08-09","at":"17:40","m":60,"c":"AK","n":"6432","a":"AirAsia"}],"best":true},{"price":28,"al":["AirAsia"],"dur":65,"segs":[{"f":"KUL","t":"KBR","dd":"2027-08-09","dt":"11:00","ad":"2027-08-09","at":"12:05","m":65,"c":"AK","n":"6442","a":"AirAsia"}],"best":true},{"price":28,"al":["AirAsia"],"dur":65,"segs":[{"f":"KUL","t":"KBR","dd":"2027-08-09","dt":"14:15","ad":"2027-08-09","at":"15:20","m":65,"c":"AK","n":"6440","a":"AirAsia"}],"best":true}],"age":1}
+{"k":"IO|CPT|JNB|2027-08-20","st":"ok","fl":[{"price":101,"al":["FlySafair"],"dur":125,"segs":[{"f":"CPT","t":"JNB","dd":"2027-08-20","dt":"18:05","ad":"2027-08-20","at":"20:10","m":125,"c":"FA","n":"217","a":"FlySafair"}],"best":true},{"price":101,"al":["FlySafair"],"dur":125,"segs":[{"f":"CPT","t":"JNB","dd":"2027-08-20","dt":"19:15","ad":"2027-08-20","at":"21:20","m":125,"c":"FA","n":"215","a":"FlySafair"}],"best":true},{"price":101,"al":["FlySafair"],"dur":125,"segs":[{"f":"CPT","t":"JNB","dd":"2027-08-20","dt":"19:50","ad":"2027-08-20","at":"21:55","m":125,"c":"FA","n":"205","a":"FlySafair"}],"best":true}],"age":1}
+{"k":"IO|NBO|ZNZ|2027-08-15","st":"empty","fl":[],"age":1}
+{"k":"IO|VFA|JNB|2027-08-20","st":"ok","fl":[{"price":191,"al":["FlySafair"],"dur":110,"segs":[{"f":"VFA","t":"JNB","dd":"2027-08-20","dt":"15:50","ad":"2027-08-20","at":"17:40","m":110,"c":"FA","n":"827","a":"FlySafair"}],"best":false},{"price":226,"al":["Fastjet"],"dur":105,"segs":[{"f":"VFA","t":"JNB","dd":"2027-08-20","dt":"13:00","ad":"2027-08-20","at":"14:45","m":105,"c":"FN","n":"8501","a":"Fastjet"}],"best":false}],"age":1}
+{"k":"IO|GRU|CGB|2027-08-15","st":"ok","fl":[{"price":73,"al":["LATAM"],"dur":140,"segs":[{"f":"GRU","t":"CGB","dd":"2027-08-15","dt":"16:05","ad":"2027-08-15","at":"17:25","m":140,"c":"LA","n":"3136","a":"LATAM"}],"best":true},{"price":73,"al":["LATAM"],"dur":140,"segs":[{"f":"GRU","t":"CGB","dd":"2027-08-15","dt":"20:35","ad":"2027-08-15","at":"21:55","m":140,"c":"LA","n":"4582","a":"LATAM"}],"best":true},{"price":73,"al":["Gol"],"dur":535,"segs":[{"f":"GRU","t":"BSB","dd":"2027-08-15","dt":"13:40","ad":"2027-08-15","at":"15:20","m":100,"c":"G3","n":"1460","a":"Gol"},{"f":"BSB","t":"CGB","dd":"2027-08-15","dt":"20:50","ad":"2027-08-15","at":"21:35","m":105,"c":"G3","n":"1714","a":"Gol"}],"best":false,"ly":{"BSB":"Brasilia"}}],"age":1}
+{"k":"IO|TBS|GYD|2027-08-21","st":"ok","fl":[{"price":153,"al":["Azerbaijan Airlines"],"dur":70,"segs":[{"f":"TBS","t":"GYD","dd":"2027-08-21","dt":"02:00","ad":"2027-08-21","at":"03:10","m":70,"c":"J2","n":"410","a":"Azerbaijan Airlines"}],"best":true},{"price":153,"al":["Azerbaijan Airlines"],"dur":70,"segs":[{"f":"TBS","t":"GYD","dd":"2027-08-21","dt":"09:40","ad":"2027-08-21","at":"10:50","m":70,"c":"J2","n":"406","a":"Azerbaijan Airlines"}],"best":true},{"price":153,"al":["Azerbaijan Airlines"],"dur":70,"segs":[{"f":"TBS","t":"GYD","dd":"2027-08-21","dt":"11:40","ad":"2027-08-21","at":"12:50","m":70,"c":"J2","n":"402","a":"Azerbaijan Airlines"}],"best":true}],"age":1}
+{"k":"IO|CGR|GRU|2027-08-25","st":"ok","fl":[{"price":68,"al":["LATAM"],"dur":110,"segs":[{"f":"CGR","t":"GRU","dd":"2027-08-25","dt":"09:30","ad":"2027-08-25","at":"12:20","m":110,"c":"LA","n":"3535","a":"LATAM"}],"best":true},{"price":68,"al":["LATAM"],"dur":115,"segs":[{"f":"CGR","t":"GRU","dd":"2027-08-25","dt":"17:00","ad":"2027-08-25","at":"19:55","m":115,"c":"LA","n":"3887","a":"LATAM"}],"best":true},{"price":68,"al":["LATAM"],"dur":120,"segs":[{"f":"CGR","t":"GRU","dd":"2027-08-25","dt":"18:35","ad":"2027-08-25","at":"21:35","m":120,"c":"LA","n":"3117","a":"LATAM"}],"best":true}],"age":1}
+{"k":"IO|ZNZ|NBO|2027-08-19","st":"ok","fl":[{"price":256,"al":["Flightlink Limited"],"dur":90,"segs":[{"f":"ZNZ","t":"NBO","dd":"2027-08-19","dt":"16:00","ad":"2027-08-19","at":"17:30","m":90,"c":"YS","n":"115","a":"Flightlink Limited"}],"best":false}],"age":1}
+{"k":"IO|LAS|SFO|2027-08-14","st":"ok","fl":[{"price":130,"al":["Frontier"],"dur":113,"segs":[{"f":"LAS","t":"SFO","dd":"2027-08-14","dt":"21:01","ad":"2027-08-14","at":"22:54","m":113,"c":"F9","n":"4157","a":"Frontier"}],"best":false},{"price":139,"al":["Frontier"],"dur":109,"segs":[{"f":"LAS","t":"SFO","dd":"2027-08-14","dt":"16:12","ad":"2027-08-14","at":"18:01","m":109,"c":"F9","n":"4401","a":"Frontier"}],"best":true},{"price":143,"al":["Southwest"],"dur":100,"segs":[{"f":"LAS","t":"SFO","dd":"2027-08-14","dt":"12:35","ad":"2027-08-14","at":"14:15","m":100,"c":"WN","n":"4701","a":"Southwest"}],"best":true}],"age":1}
+{"k":"IO|ZNZ|ARK|2027-08-13","st":"ok","fl":[{"price":70,"al":["Flightlink Limited"],"dur":70,"segs":[{"f":"ZNZ","t":"ARK","dd":"2027-08-13","dt":"15:00","ad":"2027-08-13","at":"16:10","m":70,"c":"YS","n":"109","a":"Flightlink Limited"}],"best":true},{"price":103,"al":["Flightlink Limited"],"dur":70,"segs":[{"f":"ZNZ","t":"ARK","dd":"2027-08-13","dt":"08:00","ad":"2027-08-13","at":"09:10","m":70,"c":"YS","n":"101","a":"Flightlink Limited"}],"best":false},{"price":103,"al":["Flightlink Limited"],"dur":70,"segs":[{"f":"ZNZ","t":"ARK","dd":"2027-08-13","dt":"10:00","ad":"2027-08-13","at":"11:10","m":70,"c":"YS","n":"119","a":"Flightlink Limited"}],"best":false}],"age":1}
+{"k":"IR|LPB|UYU|2027-08-18|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IR|LIM|JAE|2027-08-16|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|LPB|LIM|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|CGB|CGR|2027-08-17","st":"empty","fl":[],"age":0}
+{"k":"IO|CGK|YIA|2027-08-09","st":"empty","fl":[],"age":0}
+{"k":"IO|LOP|DPS|2027-08-18","st":"empty","fl":[],"age":0}
+{"k":"IO|DPS|YIA|2027-08-09","st":"empty","fl":[],"age":0}
+{"k":"IO|OAX|MEX|2027-08-23","st":"empty","fl":[],"age":0}
+{"k":"IO|KUL|KBR|2027-08-10","st":"empty","fl":[],"age":0}
+{"k":"IO|KBR|SDK|2027-08-13","st":"empty","fl":[],"age":0}
+{"k":"IO|SDK|BKI|2027-08-16","st":"empty","fl":[],"age":0}
+{"k":"IR|DPS|LBJ|2027-08-13|2027-08-16","st":"empty","fl":[],"age":0}
+{"k":"IO|BKI|KUL|2027-08-18","st":"empty","fl":[],"age":0}
+{"k":"IO|DPS|TMC|2027-08-10","st":"empty","fl":[],"age":0}
+{"k":"IR|DPS|LBJ|2027-08-15|2027-08-18","st":"empty","fl":[],"age":0}
+{"k":"IO|LIM|CUZ|2027-08-13","st":"empty","fl":[],"age":0}
+{"k":"IO|CUZ|LIM|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|ENE|DPS|2027-08-18","st":"empty","fl":[],"age":0}
+{"k":"IO|DPS|LBJ|2027-08-11","st":"empty","fl":[],"age":0}
+{"k":"IO|SCL|CJC|2027-08-13","st":"empty","fl":[],"age":0}
+{"k":"IR|LIM|ATA|2027-08-11|2027-08-15","st":"empty","fl":[],"age":0}
+{"k":"IO|LIM|CUZ|2027-08-11","st":"empty","fl":[],"age":0}
+{"k":"IO|NBO|ZNZ|2027-08-19","st":"empty","fl":[],"age":0}
+{"k":"IO|GOH|JAV|2027-08-10","st":"empty","fl":[],"age":0}
+{"k":"IO|GRU|CGB|2027-08-12","st":"empty","fl":[],"age":0}
+{"k":"IO|CGR|GRU|2027-08-22","st":"empty","fl":[],"age":0}
+{"k":"IO|LAS|SFO|2027-08-12","st":"empty","fl":[],"age":0}
+{"k":"IO|TBS|GYD|2027-08-20","st":"empty","fl":[],"age":0}
+{"k":"IO|ZNZ|NBO|2027-08-23","st":"empty","fl":[],"age":0}
+{"k":"IO|ZNZ|ARK|2027-08-14","st":"empty","fl":[],"age":0}
+{"k":"IO|HRE|VFA|2027-08-19","st":"empty","fl":[],"age":0}
