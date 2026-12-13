@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-12",
-  "n": 1
+  "day": "2026-12-13",
+  "n": 2
  },
- "digest_last": "2026-12-12",
+ "digest_last": "2026-12-13",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -53,7 +53,7 @@
  },
  "global": {
   "d_ALA@FCO-CIA": {
-   "min": 603
+   "min": 435
   },
   "d_ALA@MXP": {
    "min": 731
@@ -365,7 +365,7 @@
    "min": 950
   },
   "t_kirghizistan-almaty@FCO-CIA": {
-   "min": 603
+   "min": 435
   },
   "t_ladakh-zanskar@FCO-CIA": {
    "min": 828
