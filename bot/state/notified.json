@@ -3,7 +3,7 @@
   "day": "2026-12-13",
   "n": 2
  },
- "digest_last": "2026-12-13",
+ "digest_last": "2026-12-14",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -233,7 +233,7 @@
    "min": 567
   },
   "d_VXE@FCO-CIA": {
-   "min": 808
+   "min": 735
   },
   "d_VXE@MXP": {
    "min": 806
@@ -300,6 +300,9 @@
   },
   "t_canada-rockies@FCO-CIA": {
    "min": 890
+  },
+  "t_canada-rockies@LIN": {
+   "min": 964
   },
   "t_canada-rockies@MXP": {
    "min": 870
