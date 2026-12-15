@@ -1,9 +1,9 @@
 {
  "cards": {
-  "day": "2026-12-13",
-  "n": 2
+  "day": "2026-12-15",
+  "n": 3
  },
- "digest_last": "2026-12-14",
+ "digest_last": "2026-12-15",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -182,7 +182,7 @@
    "min": 460
   },
   "d_PDL@LIN": {
-   "min": 732
+   "min": 670
   },
   "d_PDL@MXP": {
    "min": 383
@@ -236,7 +236,7 @@
    "min": 735
   },
   "d_VXE@MXP": {
-   "min": 806
+   "min": 731
   },
   "t_alaska-kenai-denali@FCO-CIA": {
    "min": 930
@@ -338,7 +338,7 @@
    "min": 190
   },
   "t_georgia-svaneti@PSA": {
-   "min": 540
+   "min": 160
   },
   "t_glacier-waterton@FCO-CIA": {
    "min": 880
