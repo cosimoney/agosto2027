@@ -3,7 +3,7 @@
   "day": "2026-12-15",
   "n": 3
  },
- "digest_last": "2026-12-15",
+ "digest_last": "2026-12-16",
  "fav": {
   "d_CMB": {
    "last": 749,
@@ -56,7 +56,7 @@
    "min": 435
   },
   "d_ALA@MXP": {
-   "min": 731
+   "min": 623
   },
   "d_BOO@FCO-CIA": {
    "min": 432
@@ -140,7 +140,7 @@
    "min": 421
   },
   "d_FNC@PSA": {
-   "min": 781
+   "min": 718
   },
   "d_GYD@FCO-CIA": {
    "min": 340
@@ -186,6 +186,9 @@
   },
   "d_PDL@MXP": {
    "min": 383
+  },
+  "d_PDL@PSA": {
+   "min": 786
   },
   "d_RAI@FCO-CIA": {
    "min": 747
@@ -307,6 +310,9 @@
   "t_canada-rockies@MXP": {
    "min": 870
   },
+  "t_canada-rockies@PSA": {
+   "min": 932
+  },
   "t_capo-verde-isole@FCO-CIA": {
    "min": 688
   },
@@ -369,6 +375,9 @@
   },
   "t_kirghizistan-almaty@FCO-CIA": {
    "min": 435
+  },
+  "t_kirghizistan-almaty@MXP": {
+   "min": 623
   },
   "t_ladakh-zanskar@FCO-CIA": {
    "min": 828
